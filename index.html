@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matchday Manager — Youth Soccer Team App</title>
+  <meta name="description" content="Everything your youth soccer team needs in one app. Scheduling, live match tracking, team chat, and reminders — built for coaches and soccer parents.">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://matchdaymanager.app/">
+  <meta property="og:title" content="Matchday Manager — Youth Soccer Team App">
+  <meta property="og:description" content="Everything your youth soccer team needs in one app. Scheduling, live match tracking, team chat, and reminders — built for coaches and soccer parents.">
+  <meta property="og:image" content="https://matchdaymanager.app/assets/og-image.png"><!-- TODO: real og-image -->
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Matchday Manager — Youth Soccer Team App">
+  <meta name="twitter:description" content="Everything your youth soccer team needs in one app.">
+  <meta name="twitter:image" content="https://matchdaymanager.app/assets/og-image.png"><!-- TODO: real og-image -->
+
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            green: { 600: '#16A34A', 700: '#15803d', 50: '#f0fdf4', 100: '#dcfce7' },
+            navy: { DEFAULT: '#0B1629', light: '#1a2a4a' },
+          },
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+          borderRadius: { '2xl': '14px' },
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .hero-gradient { background: linear-gradient(160deg, #0B1629 0%, #1a2a4a 100%); }
+    .card-shadow { box-shadow: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.06); }
+  </style>
+</head>
+<body class="bg-white text-gray-900 antialiased">
+
+  <!-- ── Nav ── -->
+  <header class="hero-gradient sticky top-0 z-50 border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="/" class="flex items-center gap-2.5">
+        <div class="bg-white rounded-xl p-1.5 flex-shrink-0">
+          <img src="/assets/logo.svg" alt="Matchday Manager" class="h-7 w-auto">
+        </div>
+        <span class="text-white font-bold text-base">Matchday <span class="text-green-400">Manager</span></span>
+      </a>
+      <nav class="hidden sm:flex items-center gap-6 text-sm text-white/70">
+        <a href="#features" class="hover:text-white transition-colors">Features</a>
+        <a href="#pro" class="hover:text-white transition-colors">Pro</a>
+        <a href="/support.html" class="hover:text-white transition-colors">Support</a>
+      </nav>
+      <!-- TODO: App Store URL -->
+      <a href="#" class="hidden sm:inline-flex items-center gap-2 bg-green-600 hover:bg-green-700 text-white text-sm font-semibold px-4 py-2 rounded-xl transition-colors">
+        Download
+      </a>
+    </div>
+  </header>
+
+  <!-- ── Hero ── -->
+  <section class="hero-gradient text-white pt-20 pb-24 px-4 sm:px-6 overflow-hidden">
+    <div class="max-w-6xl mx-auto flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
+
+      <!-- Copy -->
+      <div class="flex-1 text-center lg:text-left max-w-xl">
+        <div class="inline-flex items-center gap-2 bg-white/10 border border-white/20 rounded-full px-3 py-1 text-xs font-medium text-white/80 mb-6">
+          <span class="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse"></span>
+          Now in TestFlight beta
+        </div>
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight mb-4">
+          Everything your youth soccer team needs —
+          <span class="text-green-400">in one app.</span>
+        </h1>
+        <p class="text-lg text-white/70 mb-8 leading-relaxed">
+          Scheduling, live match tracking, team chat, and reminders — built for coaches and soccer parents. No ads. No clutter.
+        </p>
+        <div class="flex flex-col sm:flex-row items-center lg:items-start gap-4">
+          <!-- TODO: App Store URL -->
+          <a href="#" class="group flex items-center gap-3 bg-white text-gray-900 rounded-2xl px-5 py-3 font-semibold hover:bg-gray-100 transition-colors card-shadow">
+            <svg class="w-6 h-6 text-gray-800" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+            </svg>
+            <div class="text-left">
+              <div class="text-xs text-gray-500">Download on the</div>
+              <div class="text-sm font-bold">App Store</div>
+            </div>
+          </a><!-- TODO: App Store URL -->
+          <p class="text-xs text-white/50">Free to download · iOS</p>
+        </div>
+      </div>
+
+      <!-- Phone mockup -->
+      <div class="flex-shrink-0 relative">
+        <div class="w-[240px] sm:w-[280px] bg-gray-800 rounded-[40px] p-2.5 shadow-2xl ring-1 ring-white/10">
+          <img src="/assets/screenshots/shot-1.svg" alt="Matchday Manager schedule screen" class="w-full rounded-[32px]">
+        </div>
+        <!-- Glow -->
+        <div class="absolute -inset-8 -z-10 blur-3xl opacity-30 rounded-full" style="background: radial-gradient(ellipse, #16A34A 0%, transparent 70%);"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Features ── -->
+  <section id="features" class="py-20 px-4 sm:px-6 bg-gray-50">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-14">
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-3">Built for the pitch. Used in the stands.</h2>
+        <p class="text-gray-500 text-lg max-w-xl mx-auto">One app that handles everything from the first whistle to the final score.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+
+        <!-- Live match tracking -->
+        <div class="bg-white rounded-2xl p-6 card-shadow border border-gray-100">
+          <div class="w-11 h-11 rounded-xl flex items-center justify-center mb-4" style="background:#f0fdf4;">
+            <svg class="w-6 h-6" style="color:#16A34A;" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12 6 12 12 16 14"/>
+            </svg>
+          </div>
+          <h3 class="font-bold text-gray-900 text-base mb-1">Live match tracking</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Clock, goals, assists, cards, subs, and a shareable match timeline — all in real time.</p>
+        </div>
+
+        <!-- Scheduling & RSVPs -->
+        <div class="bg-white rounded-2xl p-6 card-shadow border border-gray-100">
+          <div class="w-11 h-11 rounded-xl flex items-center justify-center mb-4" style="background:#eff6ff;">
+            <svg class="w-6 h-6 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+              <line x1="16" y1="2" x2="16" y2="6"/>
+              <line x1="8" y1="2" x2="8" y2="6"/>
+              <line x1="3" y1="10" x2="21" y2="10"/>
+            </svg>
+          </div>
+          <h3 class="font-bold text-gray-900 text-base mb-1">Smart scheduling &amp; RSVPs</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Games, practices, tournaments &amp; leagues — players and parents mark availability instantly.</p>
+        </div>
+
+        <!-- Team chat -->
+        <div class="bg-white rounded-2xl p-6 card-shadow border border-gray-100">
+          <div class="w-11 h-11 rounded-xl flex items-center justify-center mb-4" style="background:#fdf4ff;">
+            <svg class="w-6 h-6 text-purple-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+          </div>
+          <h3 class="font-bold text-gray-900 text-base mb-1">Team chat</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Channels, DMs, and per-match commentary — keep the whole squad on the same page.</p>
+        </div>
+
+        <!-- Roster & parents -->
+        <div class="bg-white rounded-2xl p-6 card-shadow border border-gray-100">
+          <div class="w-11 h-11 rounded-xl flex items-center justify-center mb-4" style="background:#fff7ed;">
+            <svg class="w-6 h-6 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </div>
+          <h3 class="font-bold text-gray-900 text-base mb-1">Roster &amp; parents</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Players, jersey numbers, and parent/guardian links — managed with approval flows.</p>
+        </div>
+
+        <!-- Reminders -->
+        <div class="bg-white rounded-2xl p-6 card-shadow border border-gray-100">
+          <div class="w-11 h-11 rounded-xl flex items-center justify-center mb-4" style="background:#fefce8;">
+            <svg class="w-6 h-6 text-yellow-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+              <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+            </svg>
+          </div>
+          <h3 class="font-bold text-gray-900 text-base mb-1">Reminders that land</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Push + email notifications for kickoffs, schedule changes, and approvals. Nothing slips.</p>
+        </div>
+
+        <!-- Multiple teams -->
+        <div class="bg-white rounded-2xl p-6 card-shadow border border-gray-100">
+          <div class="w-11 h-11 rounded-xl flex items-center justify-center mb-4" style="background:#f0fdf4;">
+            <svg class="w-6 h-6" style="color:#16A34A;" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="2" y="3" width="9" height="9" rx="1"/>
+              <rect x="13" y="3" width="9" height="9" rx="1"/>
+              <rect x="2" y="13" width="9" height="9" rx="1"/>
+              <rect x="13" y="13" width="9" height="9" rx="1"/>
+            </svg>
+          </div>
+          <h3 class="font-bold text-gray-900 text-base mb-1">Manage multiple teams</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Coaching two teams? Switch between them in a single tap — all in one place.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Pro teaser ── -->
+  <section id="pro" class="py-20 px-4 sm:px-6" style="background: #0B1629;">
+    <div class="max-w-4xl mx-auto text-center">
+      <div class="inline-flex items-center gap-2 bg-green-600/20 border border-green-600/30 rounded-full px-3 py-1 text-xs font-semibold text-green-400 mb-6 uppercase tracking-wide">
+        Coming soon
+      </div>
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">Matchday Pro</h2>
+      <p class="text-white/60 text-lg mb-10 max-w-xl mx-auto">Take your team to the next level with advanced stats and deeper insights — never a wall, always an upgrade.</p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-left">
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-6">
+          <div class="text-2xl mb-3">📊</div>
+          <h3 class="text-white font-bold mb-1">Stats &amp; analytics</h3>
+          <p class="text-white/50 text-sm">Goals, assists, W-L-D records, and player leaderboards across every match.</p>
+        </div>
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-6">
+          <div class="text-2xl mb-3">♾️</div>
+          <h3 class="text-white font-bold mb-1">Unlimited teams &amp; roster</h3>
+          <p class="text-white/50 text-sm">No caps. Coach as many teams with as many players as you need.</p>
+        </div>
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-6">
+          <div class="text-2xl mb-3">📅</div>
+          <h3 class="text-white font-bold mb-1">Calendar sync &amp; exports</h3>
+          <p class="text-white/50 text-sm">Sync your team schedule to Apple Calendar and export data for league platforms.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Screenshots ── -->
+  <section class="py-20 px-4 sm:px-6 bg-gray-50">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-10">
+        <h2 class="text-3xl font-extrabold text-gray-900 mb-3">See it in action</h2>
+        <p class="text-gray-500">A few views from the app.</p>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 max-w-3xl mx-auto">
+        <!-- TODO: real screenshots — replace shot-1/2/3.svg with real PNG screenshots -->
+        <img src="/assets/screenshots/shot-1.svg" alt="Schedule screen" class="rounded-2xl w-full shadow-md">
+        <img src="/assets/screenshots/shot-2.svg" alt="Match tracking screen" class="rounded-2xl w-full shadow-md">
+        <img src="/assets/screenshots/shot-3.svg" alt="Team chat screen" class="rounded-2xl w-full shadow-md hidden sm:block">
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Final CTA ── -->
+  <section class="py-20 px-4 sm:px-6 bg-white">
+    <div class="max-w-xl mx-auto text-center">
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-3">Get Matchday Manager</h2>
+      <p class="text-gray-500 mb-8">Free to download. Built for coaches and soccer families.</p>
+
+      <!-- TODO: App Store URL -->
+      <a href="#" class="inline-flex items-center gap-3 bg-gray-900 text-white rounded-2xl px-6 py-3.5 font-semibold hover:bg-gray-700 transition-colors card-shadow mx-auto">
+        <svg class="w-7 h-7" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+        </svg>
+        <div class="text-left">
+          <div class="text-xs text-white/60">Download on the</div>
+          <div class="text-base font-bold">App Store</div>
+        </div>
+      </a><!-- TODO: App Store URL -->
+
+      <p class="text-xs text-gray-400 mt-4">
+        Currently in TestFlight beta.
+        <!-- TODO: TestFlight public link -->
+      </p>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer class="border-t border-gray-100 py-10 px-4 sm:px-6" style="background:#F3F4F6;">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-gray-500">
+      <a href="/" class="flex items-center gap-2">
+        <img src="/assets/logo.svg" alt="Matchday Manager" class="h-8 w-auto">
+      </a>
+      <nav class="flex flex-wrap items-center justify-center gap-5">
+        <a href="/privacy.html" class="hover:text-gray-800 transition-colors">Privacy Policy</a>
+        <a href="/support.html" class="hover:text-gray-800 transition-colors">Support</a>
+        <a href="/terms.html" class="hover:text-gray-800 transition-colors">Terms of Use</a>
+        <!-- TODO: confirm support@matchdaymanager.app vs owner's address -->
+        <a href="mailto:support@matchdaymanager.app" class="hover:text-gray-800 transition-colors">support@matchdaymanager.app</a>
+      </nav>
+      <p>&copy; <script>document.write(new Date().getFullYear())</script> Matchday Manager</p>
+    </div>
+  </footer>
+
+</body>
+</html>

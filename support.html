@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support — Matchday Manager</title>
+  <meta name="description" content="Get help with Matchday Manager">
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>body { font-family: 'Inter', system-ui, sans-serif; }</style>
+</head>
+<body class="bg-white text-gray-900 antialiased">
+
+  <header style="background:#0B1629;" class="sticky top-0 z-50 border-b border-white/10">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="/" class="flex items-center gap-2.5">
+        <div class="bg-white rounded-xl p-1.5 flex-shrink-0">
+          <img src="/assets/logo.svg" alt="Matchday Manager" class="h-7 w-auto">
+        </div>
+        <span class="text-white font-bold text-sm">Matchday Manager</span>
+      </a>
+      <a href="/" class="text-white/60 hover:text-white text-sm transition-colors">← Back</a>
+    </div>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-4 sm:px-6 py-16">
+    <h1 class="text-3xl font-extrabold text-gray-900 mb-2">Support</h1>
+    <p class="text-gray-500 mb-10">We're here to help. Reach out and we'll get back to you as soon as possible.</p>
+
+    <!-- Contact card -->
+    <div class="bg-gray-50 border border-gray-200 rounded-2xl p-8 mb-12">
+      <h2 class="text-lg font-bold text-gray-900 mb-1">Contact us</h2>
+      <p class="text-gray-500 text-sm mb-5">For bug reports, feature requests, account issues, or anything else — email us directly.</p>
+      <!-- TODO: confirm support@matchdaymanager.app vs owner's address -->
+      <a href="mailto:support@matchdaymanager.app" class="inline-flex items-center gap-2 bg-gray-900 text-white px-5 py-2.5 rounded-xl font-semibold text-sm hover:bg-gray-700 transition-colors">
+        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+          <polyline points="22,6 12,12 2,6"/>
+        </svg>
+        support@matchdaymanager.app
+      </a>
+    </div>
+
+    <!-- FAQ -->
+    <h2 class="text-xl font-bold text-gray-900 mb-6">Frequently asked questions</h2>
+
+    <div class="space-y-5">
+
+      <details class="border border-gray-200 rounded-2xl overflow-hidden group">
+        <summary class="flex items-center justify-between p-5 cursor-pointer font-semibold text-gray-800 hover:bg-gray-50 transition-colors">
+          How do I add players to my team?
+          <svg class="w-5 h-5 text-gray-400 transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="px-5 pb-5 text-gray-600 text-sm leading-relaxed border-t border-gray-100">
+          Open your team in the app, tap <strong>Roster</strong>, then the <strong>+</strong> button to add a player. You can enter their name and jersey number. To link a parent or guardian, tap the player's profile and use the <strong>Add guardian</strong> option — they'll receive an email invitation.
+        </div>
+      </details>
+
+      <details class="border border-gray-200 rounded-2xl overflow-hidden group">
+        <summary class="flex items-center justify-between p-5 cursor-pointer font-semibold text-gray-800 hover:bg-gray-50 transition-colors">
+          How do I schedule a game or practice?
+          <svg class="w-5 h-5 text-gray-400 transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="px-5 pb-5 text-gray-600 text-sm leading-relaxed border-t border-gray-100">
+          Go to the <strong>Schedule</strong> tab and tap the <strong>+</strong> button. Choose the event type (game, practice, tournament, or league match), set the date and time, and save. Team members will be notified and can mark their availability.
+        </div>
+      </details>
+
+      <details class="border border-gray-200 rounded-2xl overflow-hidden group">
+        <summary class="flex items-center justify-between p-5 cursor-pointer font-semibold text-gray-800 hover:bg-gray-50 transition-colors">
+          How does live match tracking work?
+          <svg class="w-5 h-5 text-gray-400 transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="px-5 pb-5 text-gray-600 text-sm leading-relaxed border-t border-gray-100">
+          When it's matchday, open the scheduled game and tap <strong>Start match</strong>. You can log goals, assists, cards, and substitutions as they happen. The timeline is visible to the whole team in real time, and you can share it with anyone via a link.
+        </div>
+      </details>
+
+      <details class="border border-gray-200 rounded-2xl overflow-hidden group">
+        <summary class="flex items-center justify-between p-5 cursor-pointer font-semibold text-gray-800 hover:bg-gray-50 transition-colors">
+          Can parents use the app?
+          <svg class="w-5 h-5 text-gray-400 transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="px-5 pb-5 text-gray-600 text-sm leading-relaxed border-t border-gray-100">
+          Yes. Parents/guardians linked to a player can view the team schedule, receive reminders, participate in team chat, and mark their child's availability. The coach controls what each role can see and do.
+        </div>
+      </details>
+
+      <details class="border border-gray-200 rounded-2xl overflow-hidden group">
+        <summary class="flex items-center justify-between p-5 cursor-pointer font-semibold text-gray-800 hover:bg-gray-50 transition-colors">
+          How do I delete my account?
+          <svg class="w-5 h-5 text-gray-400 transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="px-5 pb-5 text-gray-600 text-sm leading-relaxed border-t border-gray-100">
+          You can delete your account from <strong>Settings → Account → Delete account</strong> in the app. This will permanently remove your account and all associated data. If you can't access the app, email us and we'll handle it for you.
+        </div>
+      </details>
+
+      <details class="border border-gray-200 rounded-2xl overflow-hidden group">
+        <summary class="flex items-center justify-between p-5 cursor-pointer font-semibold text-gray-800 hover:bg-gray-50 transition-colors">
+          Is Matchday Manager free?
+          <svg class="w-5 h-5 text-gray-400 transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="px-5 pb-5 text-gray-600 text-sm leading-relaxed border-t border-gray-100">
+          Yes — Matchday Manager is free to download and use. A <strong>Matchday Pro</strong> subscription with advanced stats, analytics, and additional features is coming soon.
+        </div>
+      </details>
+
+    </div>
+
+    <div class="mt-12 p-6 bg-green-50 border border-green-200 rounded-2xl text-center">
+      <p class="text-gray-700 font-medium mb-1">Still need help?</p>
+      <p class="text-gray-500 text-sm mb-4">Drop us an email — we respond within 1–2 business days.</p>
+      <!-- TODO: confirm support@matchdaymanager.app vs owner's address -->
+      <a href="mailto:support@matchdaymanager.app" class="text-green-700 font-semibold underline underline-offset-2 hover:text-green-900 transition-colors">support@matchdaymanager.app</a>
+    </div>
+
+  </main>
+
+  <footer class="border-t border-gray-100 py-8 px-4 sm:px-6 bg-gray-50">
+    <div class="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-gray-500">
+      <span>&copy; <script>document.write(new Date().getFullYear())</script> Matchday Manager</span>
+      <nav class="flex gap-5">
+        <a href="/privacy.html" class="hover:text-gray-800">Privacy</a>
+        <a href="/support.html" class="hover:text-gray-800 font-medium text-gray-700">Support</a>
+        <a href="/terms.html" class="hover:text-gray-800">Terms</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>
