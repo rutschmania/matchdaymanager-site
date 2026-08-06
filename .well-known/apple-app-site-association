@@ -1,4 +1,5 @@
 {
+  "_comment": "PLACEHOLDER STUB for future iOS Universal Links. When ready, populate applinks.details with { appIDs: [\"ZBCH4TSZ8P.com.rutschmania.Matchday\"], components: [...] } so paths like /join/<code> and the email CTA deep-link into the app. Must be served as application/json over HTTPS with no extension (GitHub Pages serves /.well-known/* as-is because .nojekyll is present). Empty apps/details below = no associations claimed yet.",
   "applinks": {
     "apps": [],
     "details": []
