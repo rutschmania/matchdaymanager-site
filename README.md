@@ -22,9 +22,6 @@ domain **`matchdaymanager.app`**.
 | `assets/` | `logo.svg`, `icon.png`, `favicon.png`, `og-image.png`, `screenshots/` |
 
 ## Known stubs / TODOs (search the codebase for `TODO`)
-- **App Store links** — every download CTA and badge is `href="#"` with a `<!-- TODO: App Store URL -->`
-  comment. The app is in TestFlight beta; swap in the real URL at launch.
-- **TestFlight public link** — `<!-- TODO: TestFlight public link -->` next to the "In TestFlight beta" notes.
 - **Screenshots** — `assets/screenshots/shot-{1,2,3}.svg` are branded placeholders labeled
   `TODO: real screenshots`. Replace with real app captures (and re-point `index.html` if you change filenames/extensions).
 - **OG image** — `assets/og-image.png` (1200×630) is a clean branded card; refresh if the messaging changes.
