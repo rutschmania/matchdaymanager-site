@@ -22,8 +22,9 @@ domain **`matchdaymanager.app`**.
 | `assets/` | `logo.svg`, `icon.png`, `favicon.png`, `og-image.png`, `screenshots/` |
 
 ## Known stubs / TODOs (search the codebase for `TODO`)
-- **Screenshots** — `assets/screenshots/shot-{1,2,3}.svg` are branded placeholders labeled
-  `TODO: real screenshots`. Replace with real app captures (and re-point `index.html` if you change filenames/extensions).
+- **Hero mockup** — `assets/screenshots/shot-2.svg` is a stylized wireframe, not a real capture.
+  The screenshot gallery section was removed at launch; re-add it with real app captures when ready
+  (the App Store listing's marketing shots are a good source).
 - **OG image** — `assets/og-image.png` (1200×630) is a clean branded card; refresh if the messaging changes.
   Source vector is `assets/og-image.svg` (rasterize with any SVG→PNG tool).
 - **Support email** — `support@matchdaymanager.app` is published across the site (confirmed address).
